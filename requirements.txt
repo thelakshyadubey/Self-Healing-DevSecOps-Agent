@@ -1,0 +1,6 @@
+groq
+gitpython
+PyGithub
+python-dotenv
+pytest
+requests
